@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPS jamming is cheaper and more common than most assume | The Fathom Line</title>
+<meta name="description" content="Why so little equipment is needed to jam a receiver, how widespread maritime jamming has become, and what a loss of position means on board.">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a class="brand" href="../../index.html">
+      <span class="brand-name">The Fathom Line</span>
+      <span class="brand-tag">Below the surface of maritime cybersecurity</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="../../index.html" aria-current="page">Articles</a>
+      <a href="../../about/index.html" >About</a>
+    </nav>
+  </div>
+  <div class="soundings" aria-hidden="true"></div>
+</header>
+<main id="main" class="wrap">
+<article class="article">
+<p class="kicker">Article 5</p>
+<h1>GPS jamming is cheaper and more common than most assume</h1>
+<p class="standfirst">Why so little equipment is needed to jam a receiver, how widespread maritime jamming has become, and what a loss of position means on board.</p>
+<div class="prose">
+<p>Every system on board that reports a position, AIS included, is usually pulling that position from GPS. Jamming a GPS receiver does not take a nation state, or even much money.</p>
+<h2>Why so little equipment is needed</h2>
+<p>By the time a GPS signal reaches a receiver on the ground it has travelled over 20,000 kilometres from the satellite, and it arrives at a power level of roughly negative 130 dBm. At that level even 10 milliwatts of interference at close range is enough to overwhelm it (Airpinpoint, 2026), which is why jamming a receiver is far easier than jamming a mobile phone network.</p>
+<p>Consumer jamming devices reflect this. Units sell openly online in the $25 to $50 range, plug into a standard 12V socket, and need no configuration or technical skill to operate. A small box with an antenna, switched on, is enough to blank GPS reception within a 10 to 50 metre radius (Airpinpoint, 2026). Higher power units, still well short of specialist military equipment, extend that radius to several kilometres and cost in the hundreds or low thousands of dollars. Laws on sale and use vary between countries. In the US operating one is a federal offence, and the FCC has issued fines of tens of thousands of dollars for individual violations and tens of millions for commercial sellers (GPS.gov, n.d.).</p>
+<h2>Jamming at sea</h2>
+<p>Maritime jamming is now measured in hundreds of thousands of events. Windward&rsquo;s tracking recorded close to 978,000 GPS jamming events globally in the first quarter of 2026, with 98% of that volume concentrated in the Middle East Gulf during the early weeks of the Iran conflict and more than 1,100 vessels affected directly. The Black Sea ranked as the second largest jamming theatre in the same quarter, with 7,630 recorded cases (Windward, via Cyprus Shipping News, 2026).</p>
+<p>Research from Gdynia Maritime University, using a sensor suite aboard a research vessel near the Polish coast, found GNSS positioning was unavailable roughly 17% of the time during the most intense jamming period observed, with signal strength increasing as the vessel moved from port into open water. The pattern of interference, including jamming that partially overlapped a spoofed signal and components that switched on and off in unison, led the researchers to conclude that the region is covered by a coordinated network of transmitter sites (The Maritime Executive, 2025).</p>
+<p>Regional clustering is consistent across sources. The Baltic Sea, the Black Sea, the Eastern Mediterranean, the Red Sea, and the Persian Gulf all show sustained, elevated jamming tied to geopolitical tensions in each area, with Kaliningrad identified as a persistent source of Baltic interference and the Strait of Hormuz and Gulf of Oman dominating activity during periods of conflict in Iran (Windward, 2026; FlySafe, 2026). A vessel does not need to be a target; a ship transiting a contested chokepoint can lose its position fix simply by being in that stretch of water.</p>
+<p>GPS interference is considered a contributing factor in the grounding of the container ship Antonia off Jeddah in May 2025, and of the bulker Meghna Princess in the Gulf of Finland a few months earlier (Foreign Policy, 2026).</p>
+<h2>What this means on board</h2>
+<p>Losing a GPS fix quietly degrades everything downstream of it, including AIS position reporting, chartplotter accuracy, autopilot behaviour, and any system that assumes the position feed is trustworthy without checking it. The practical response is redundancy. Know how bridge systems behave when GPS drops out or is fed a false signal, cross check position against radar and dead reckoning in known high risk waters, and treat a sudden, unexplained jump in reported position as a possible spoofing indicator worth investigating.</p>
+<p>Governments are responding. The UK allocated £71 million toward rebuilding a national eLoran capability and a further £13 million toward a GNSS interference monitoring system in November 2025, and similar terrestrial backup systems are in development or already running in South Korea, Germany, Finland, and Estonia (Yachting World, 2026).</p>
+<section class="sources" aria-labelledby="sources"><h2 id="sources">Sources</h2>
+<ol>
+<li>Airpinpoint (2026) 'GPS Jammers and Blockers (2026): How They Work, If They're Legal, and What They Can't Block'. Available at: <a href="https://airpinpoint.com/blog/gps-tracker-jammer-fleet">https://airpinpoint.com/blog/gps-tracker-jammer-fleet</a> (Accessed: 5 September 2026).</li>
+<li>Cyprus Shipping News (2026) 'What Is GPS Jamming and Why Are We Seeing So Much of It?'. Available at: <a href="https://cyprusshippingnews.com/2026/06/24/what-is-gps-jamming-and-why-are-we-seeing-so-much-of-it/">https://cyprusshippingnews.com/2026/06/24/what-is-gps-jamming-and-why-are-we-seeing-so-much-of-it/</a> (Accessed: 5 September 2026).</li>
+<li>FlySafe (2026) 'GPS Jamming Map 2026: Where Signal Interference Is Happening Now'. Available at: <a href="https://flysafe.zone/blog/gps-jamming-map-2026-where-signal-interference-is-happening-now-mneent4t-mneljbg9/">https://flysafe.zone/blog/gps-jamming-map-2026-where-signal-interference-is-happening-now-mneent4t-mneljbg9/</a> (Accessed: 5 September 2026).</li>
+<li>Foreign Policy (2026) 'The Epidemic of GPS Jamming'. Available at: <a href="https://foreignpolicy.com/2026/06/01/gps-jamming-hormuz-russia-baltic-aviation-shipping-trade/">https://foreignpolicy.com/2026/06/01/gps-jamming-hormuz-russia-baltic-aviation-shipping-trade/</a> (Accessed: 5 September 2026).</li>
+<li>GPS.gov (n.d.) 'Information About GPS Jamming'. Available at: <a href="https://www.gps.gov/information-about-gps-jamming">https://www.gps.gov/information-about-gps-jamming</a> (Accessed: 5 September 2026).</li>
+<li>The Maritime Executive (2025) 'Study: Baltic GPS Disruption Comes From a Tactically-Controlled Network'. Available at: <a href="https://maritime-executive.com/article/study-baltic-gps-disruption-comes-from-a-tactically-controlled-network">https://maritime-executive.com/article/study-baltic-gps-disruption-comes-from-a-tactically-controlled-network</a> (Accessed: 5 September 2026).</li>
+<li>Windward (2026) 'What Is GPS Jamming and Why Is It Surging in 2026?'. Available at: <a href="https://windward.ai/blog/what-is-gps-jamming-and-why-are-we-seeing-so-much-of-it/">https://windward.ai/blog/what-is-gps-jamming-and-why-are-we-seeing-so-much-of-it/</a> (Accessed: 5 September 2026).</li>
+<li>Yachting World (2026) 'Russian Submarines and GPS Jamming: The New Reality for Baltic Cruisers'. Available at: <a href="https://www.yachtingworld.com/cruising/russian-submarines-and-gps-jamming-the-new-reality-for-baltic-cruisers-162191">https://www.yachtingworld.com/cruising/russian-submarines-and-gps-jamming-the-new-reality-for-baltic-cruisers-162191</a> (Accessed: 5 September 2026).</li>
+</ol></section>
+</div>
+</article>
+<nav class="pager" aria-label="More articles"><a class="prev" href="../getting-online-from-a-small-boat/index.html"><span>Previous</span>Getting online from a small boat</a><span></span></nav>
+</main>
+<footer class="wrap footer">
+  <p>Written in a personal capacity. Views are the author's own. <a href="../../about/index.html#independence">Independence statement</a>.</p>
+</footer>
+</body>
+</html>
