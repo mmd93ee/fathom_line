@@ -10,10 +10,10 @@ The writing is aimed at anyone with an interest in how vessels and the systems a
 
 ## Author
 
-Matthew Dutton is a technology leader with an MSc in Cybercrime. He volunteers in cyber protection work with the police, and is an offshore sailor and scuba diver.
+Matthew Dutton has an MSc in Cybercrime, and is an offshore sailor and scuba diver.
 
 ## Independence
 
-The Fathom Line is written in a personal capacity. The views expressed are the author's own and do not represent those of any employer, any organisation he volunteers with, or any other body. Nothing here draws on official or non public information.
+The Fathom Line is written in a personal capacity. The views expressed are the author's own and do not represent those of any other person or organisation. Everything here is drawn from public sources.
 
 The articles are general commentary and are not professional, legal, or security advice for any particular vessel or organisation; anyone making decisions about their own will want advice suited to their circumstances. No products or services are endorsed, and named manufacturers and suppliers appear only as examples drawn from public sources.
