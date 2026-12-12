@@ -10,7 +10,7 @@ The writing is aimed at anyone with an interest in how vessels and the systems a
 
 ## Author
 
-Matthew Dutton has an MSc in Cybercrime, and is an offshore sailor and scuba diver.
+Matthew Dutton has an MSc in Cybercrime, and is a yacht sailor and scuba diver.
 
 ## Independence
 
