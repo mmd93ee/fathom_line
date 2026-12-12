@@ -23,9 +23,9 @@ GPS interference is considered a contributing factor in the grounding of the con
 
 ## What this means on board
 
-Losing a GPS fix quietly degrades everything downstream of it, including AIS position reporting, chartplotter accuracy, autopilot behaviour, and any system that assumes the position feed is trustworthy without checking it. The practical response is redundancy. Know how bridge systems behave when GPS drops out or is fed a false signal, cross check position against radar and dead reckoning in known high risk waters, and treat a sudden, unexplained jump in reported position as a possible spoofing indicator worth investigating.
+Losing a GPS fix quietly degrades everything downstream of it, including AIS position reporting, chartplotter accuracy, autopilot behaviour, and any system that assumes the position feed is trustworthy without checking it. The usual answer is redundancy, much as it always has been at sea; knowing how the bridge systems behave when GPS drops out or is fed a false signal, cross checking against radar and dead reckoning in waters known for interference, and treating a sudden, unexplained jump in position as something to look into.
 
-Governments are responding. The UK allocated £71 million toward rebuilding a national eLoran capability and a further £13 million toward a GNSS interference monitoring system in November 2025, and similar terrestrial backup systems are in development or already running in South Korea, Germany, Finland, and Estonia (Yachting World, 2026).
+Governments are responding too. The UK allocated £71 million toward rebuilding a national eLoran capability and a further £13 million toward a GNSS interference monitoring system in November 2025, and similar terrestrial backup systems are in development or already running in South Korea, Germany, Finland, and Estonia (Yachting World, 2026).
 
 ## Sources
 

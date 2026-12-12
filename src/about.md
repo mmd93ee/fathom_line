@@ -16,4 +16,4 @@ Matthew Dutton is a technology leader with an MSc in Cybercrime. He volunteers i
 
 The Fathom Line is written in a personal capacity. The views expressed are the author's own and do not represent those of any employer, any organisation he volunteers with, or any other body. Nothing here draws on official or non public information.
 
-The articles are general commentary and do not constitute professional, legal, or security advice for any particular vessel or organisation. Readers should take advice suited to their own circumstances before acting on anything here. No products or services are endorsed, and named manufacturers and suppliers appear only as examples drawn from public sources.
+The articles are general commentary and are not professional, legal, or security advice for any particular vessel or organisation; anyone making decisions about their own will want advice suited to their circumstances. No products or services are endorsed, and named manufacturers and suppliers appear only as examples drawn from public sources.

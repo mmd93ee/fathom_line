@@ -27,13 +27,13 @@ The timing also tends to be predictable. Lift out, winter storage, next season's
 
 ## What marinas hold
 
-For marinas the practical exposure is less the guest WiFi than the email account and booking system that customers trust. The Caribbean case relied on a marina's own website and mailbox being compromised and on a directory listing that nobody was checking (Noonsite, n.d.). A marina that takes payment by card through its own site, publishes its bank details only in documents customers already hold, and tells berth holders that it will never change payment details by email, gives its customers a way to recognise a false request.
+For marinas the practical exposure is less the guest WiFi than the email account and booking system that customers trust. The Caribbean case relied on a marina's own website and mailbox being compromised and on a directory listing that nobody was checking (Noonsite, n.d.). Marinas that take card payments through their own site, keep their bank details to documents customers already hold, and tell berth holders they will never change payment details by email make a false request much easier to spot.
 
-## Practical steps
+## What tends to help
 
-For owners, the measures with the most effect are mostly about payments and habits. Confirm any berth booking, invoice, or change of bank details by phone, using a number found independently and never one given in the email; be wary of any marina, yard, or seller that will only accept a bank transfer (Noonsite, n.d.); pay by card where possible, since it usually offers more recourse; and decline any buyer who offers more than the asking price.
+Most of what helps is about payments and habits. A quick phone call to check a berth booking, an invoice, or a change of bank details, on a number found independently, catches a lot of these scams, and so does a little caution around any marina, yard, or seller that will only take a bank transfer (Noonsite, n.d.). Paying by card usually gives more recourse if something goes wrong, and a buyer offering more than the asking price is a familiar warning sign.
 
-On the boat itself, change the factory passwords on the router, booster, and any instrument gateway, and avoid passwords built from the boat's name or registration. Set boosters so they do not join open networks automatically, run chart and firmware updates over a trusted connection, and switch off or pause what is not needed while the boat is laid up.
+On the boat, changing the factory passwords on the router, booster, and any instrument gateway, and avoiding passwords based on the boat's name or registration, deals with the easiest problems. Setting boosters not to join open networks automatically, doing updates over a trusted connection, and switching off what isn't needed over the winter all help too.
 
 Fraud and cyber crime in the UK can be reported to Report Fraud, the national service run by the City of London Police, which replaced Action Fraud in December 2025 (techUK, 2025).
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Your boat is connected. Is it protected? | The Fathom Line</title>
-<meta name="description" content="An introduction to the quieter cyber risks on board; AIS that trusts what it hears, GPS that is easy to jam, and networks that were never designed with an adversary in mind.">
+<meta name="description" content="A first look at some of the quieter cyber risks on a modern boat; AIS, GPS, and the networks that tie the electronics together.">
 <link rel="stylesheet" href="../../assets/style.css">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 </head>
@@ -27,27 +27,27 @@
 <article class="article">
 <p class="kicker">Article 1</p>
 <h1>Your boat is connected. Is it protected?</h1>
-<p class="standfirst">An introduction to the quieter cyber risks on board; AIS that trusts what it hears, GPS that is easy to jam, and networks that were never designed with an adversary in mind.</p>
+<p class="standfirst">A first look at some of the quieter cyber risks on a modern boat; AIS, GPS, and the networks that tie the electronics together.</p>
 <div class="prose">
-<p>A modern vessel, whether a forty foot cruiser or a superyacht on charter, now carries more electronics than most small offices did fifteen years ago. AIS transponders, chartplotters, satellite comms, onboard WiFi for guests and crew, and engine monitoring systems that phone home to the manufacturer. All of it sits on a network, and most of that network was never designed with an adversary in mind.</p>
-<p>The likely risks are quieter than an attacker cutting the engines mid Atlantic, and arguably more useful to understand because of it.</p>
+<p>A modern boat, whether a forty foot cruiser or a superyacht on charter, now carries more electronics than most small offices did fifteen years ago. There is the AIS transponder, the chartplotter, satellite comms, WiFi for guests and crew, and quite often an engine that reports back to its manufacturer. All of it ends up on a network of some kind, and very little of it was designed with anyone hostile in mind.</p>
+<p>That sounds more dramatic than it usually is. The risks that turn up in practice are fairly quiet ones, and they are interesting partly for that reason.</p>
 <h2>AIS was built for safety</h2>
-<p>Automatic Identification System transponders broadcast a vessel&rsquo;s position, course, speed, and identity to anyone listening within VHF range. AIS was designed in the 1990s to prevent collisions, and it does that job well. It was never designed to verify that the data being broadcast is genuine.</p>
-<p>There is no encryption on an AIS signal and no signing. Any receiver can read it, and a moderately capable transmitter can put a message on the air that looks exactly like a legitimate vessel report. A ghost ship can appear on the chart of every vessel nearby; a real vessel&rsquo;s position can be reported somewhere it is not; a port&rsquo;s vessel traffic system can be fed a picture of the harbour that does not match reality.</p>
-<p>None of this requires exotic equipment. A software defined radio costing under a hundred pounds and some freely available software is enough to receive AIS traffic and study how it behaves. Understanding that the protocol trusts everything it hears is the first step in knowing where the exposure sits, whether for a skipper, a port operator, or an insurer pricing risk on a fleet.</p>
+<p>AIS transponders broadcast a vessel&rsquo;s position, course, speed, and identity to anyone listening within VHF range. The system was designed in the 1990s to help ships avoid each other, and it does that well. Checking that a broadcast is genuine was simply never part of the brief.</p>
+<p>There is no encryption on an AIS signal and no signing, so anyone can read it, and anyone with a capable transmitter can send a message that looks just like a real vessel report. In principle a ghost ship can appear on every chart nearby, a real vessel can show up somewhere it isn&rsquo;t, and a port&rsquo;s traffic picture can drift away from what is actually in the harbour.</p>
+<p>Listening in needs very little kit. A software defined radio costing under a hundred pounds and some free software will pick up AIS traffic and show how it behaves, which is a good way to see that the protocol takes what it hears on trust.</p>
 <h2>GPS jamming is cheaper and more common than most assume</h2>
-<p>Every system on board that reports a position, AIS included, is usually pulling that position from GPS. Jamming a GPS receiver does not take a nation state. A cheap consumer unit can blank reception over tens of metres, and higher power equipment can reach several kilometres depending on power and terrain.</p>
-<p>Jamming incidents cluster in known areas. Parts of the Baltic, the eastern Mediterranean, and stretches of the Persian Gulf report elevated activity, often tied to nearby geopolitical friction more than to anything aimed at commercial or leisure traffic. A vessel caught in the middle does not need to be the target to lose its position fix, and losing that fix quietly degrades everything downstream of it, from AIS reporting to chartplotter accuracy to autopilot behaviour.</p>
-<p>The practical answer is redundancy. Know how the systems on board behave when GPS drops out, and avoid relying on AIS or chartplotter output as the only source of position.</p>
-<h2>Marina and port WiFi carries its own quiet risk</h2>
-<p>Guest and crew WiFi on board, and the shore side networks vessels connect to in marinas and ports, tend to get far less scrutiny than the navigation systems a few metres away. A poorly segmented onboard network can put engine monitoring, guest devices, and crew laptops on the same broadcast domain, and a laptop compromised on a marina network can become a stepping stone onto whatever it later connects to aboard.</p>
-<p>Segmentation is the unglamorous fix, and it works. Navigation and operational technology belong on a network that guest and crew devices cannot reach, however convenient a single flat network might seem at setup.</p>
-<h2>Why this matters beyond the individual vessel</h2>
-<p>For fleet operators, insurers, and port authorities the exposure compounds. A single spoofed AIS track can trigger a false collision alert across dozens of nearby vessels; a jammed GPS receiver on one ship in a busy shipping lane changes the risk picture for everyone around it; a compromised onboard network on a chartered vessel is a liability question as much as a technical one.</p>
-<p>Regulation is starting to catch up, with IMO guidance and MCA requirements increasingly referencing cyber resilience alongside traditional safety of navigation, and marine insurers beginning to ask more pointed questions during underwriting. None of it moves quickly.</p>
+<p>Almost everything on board that reports a position, AIS included, takes it from GPS. Jamming a GPS receiver is well within reach of a private individual; a cheap consumer unit can blank reception over tens of metres, and higher power equipment can reach several kilometres depending on power and terrain.</p>
+<p>Most reported jamming clusters in a few areas. Parts of the Baltic, the eastern Mediterranean, and stretches of the Persian Gulf see a lot of it, usually linked to regional tensions and rarely aimed at commercial or leisure traffic. A boat passing through can still lose its fix, and when that happens the effect runs through AIS reporting, the chartplotter, and the autopilot.</p>
+<p>Much of the answer is familiar seamanship; a second position source, paper charts, and a rough idea of how the electronics behave when GPS drops out.</p>
+<h2>Marina and port WiFi</h2>
+<p>Onboard WiFi, and the networks boats join in marinas and ports, tend to get less attention than the navigation kit. On a lot of boats the engine monitoring, guest devices, and crew laptops all share one network, so a laptop that picks something up on a marina connection can carry it aboard and onto everything else.</p>
+<p>Keeping navigation and engine systems on a separate network from everyday devices is a well understood step in IT, and on a boat it is often simpler than people expect.</p>
+<h2>Beyond the individual boat</h2>
+<p>For fleet operators, insurers, and port authorities these issues add up. A single spoofed AIS track could set off collision alerts across a busy area; a jammed receiver on one ship changes the picture for those around it; a compromised network on a chartered vessel becomes a liability question as well as a technical one.</p>
+<p>Regulation is gradually catching up, with IMO guidance and MCA requirements referring more often to cyber resilience, and marine insurers asking more about it at underwriting. It is moving slowly, as these things tend to.</p>
 </div>
 </article>
-<nav class="pager" aria-label="More articles"><span></span><a class="next" href="../guest-wifi-and-engine-monitoring/index.html"><span>Next</span>Guest WiFi and engine monitoring should never share a network</a></nav>
+<nav class="pager" aria-label="More articles"><span></span><a class="next" href="../guest-wifi-and-engine-monitoring/index.html"><span>Next</span>Guest WiFi and engine monitoring on the same network</a></nav>
 </main>
 <footer class="wrap footer">
   <p>Written in a personal capacity. Views are the author's own. <a href="../../about/index.html#independence">Independence statement</a>.</p>
